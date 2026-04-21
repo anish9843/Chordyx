@@ -1,0 +1,39 @@
+{
+  "guitar": [
+    { "name": "G major",  "symbol": "G",     "notes": ["G","B","D"],      "difficulty": "beginner",     "voicings": [{"frets": [3,2,0,0,0,3],   "fingers": [2,1,0,0,0,3],   "barre": null}] },
+    { "name": "C major",  "symbol": "C",     "notes": ["C","E","G"],      "difficulty": "beginner",     "voicings": [{"frets": [-1,3,2,0,1,0],  "fingers": [0,3,2,0,1,0],   "barre": null}] },
+    { "name": "D major",  "symbol": "D",     "notes": ["D","F#","A"],     "difficulty": "beginner",     "voicings": [{"frets": [-1,-1,0,2,3,2], "fingers": [0,0,0,1,3,2],   "barre": null}] },
+    { "name": "E major",  "symbol": "E",     "notes": ["E","G#","B"],     "difficulty": "beginner",     "voicings": [{"frets": [0,2,2,1,0,0],   "fingers": [0,2,3,1,0,0],   "barre": null}] },
+    { "name": "A major",  "symbol": "A",     "notes": ["A","C#","E"],     "difficulty": "beginner",     "voicings": [{"frets": [-1,0,2,2,2,0],  "fingers": [0,0,1,2,3,0],   "barre": null}] },
+    { "name": "A minor",  "symbol": "Am",    "notes": ["A","C","E"],      "difficulty": "beginner",     "voicings": [{"frets": [-1,0,2,2,1,0],  "fingers": [0,0,2,3,1,0],   "barre": null}] },
+    { "name": "E minor",  "symbol": "Em",    "notes": ["E","G","B"],      "difficulty": "beginner",     "voicings": [{"frets": [0,2,2,0,0,0],   "fingers": [0,2,3,0,0,0],   "barre": null}] },
+    { "name": "D minor",  "symbol": "Dm",    "notes": ["D","F","A"],      "difficulty": "beginner",     "voicings": [{"frets": [-1,-1,0,2,3,1], "fingers": [0,0,0,2,3,1],   "barre": null}] },
+    { "name": "F major",  "symbol": "F",     "notes": ["F","A","C"],      "difficulty": "intermediate", "voicings": [{"frets": [1,3,3,2,1,1],   "fingers": [1,3,4,2,1,1],   "barre": 1}] },
+    { "name": "B minor",  "symbol": "Bm",    "notes": ["B","D","F#"],     "difficulty": "intermediate", "voicings": [{"frets": [-1,2,4,4,3,2],  "fingers": [0,1,3,4,2,1],   "barre": 2}] },
+    { "name": "G7",       "symbol": "G7",    "notes": ["G","B","D","F"],  "difficulty": "beginner",     "voicings": [{"frets": [3,2,0,0,0,1],   "fingers": [3,2,0,0,0,1],   "barre": null}] },
+    { "name": "E7",       "symbol": "E7",    "notes": ["E","G#","B","D"], "difficulty": "beginner",     "voicings": [{"frets": [0,2,0,1,0,0],   "fingers": [0,2,0,1,0,0],   "barre": null}] },
+    { "name": "A7",       "symbol": "A7",    "notes": ["A","C#","E","G"], "difficulty": "beginner",     "voicings": [{"frets": [-1,0,2,0,2,0],  "fingers": [0,0,2,0,3,0],   "barre": null}] },
+    { "name": "Cadd9",    "symbol": "Cadd9", "notes": ["C","D","E","G"],  "difficulty": "intermediate", "voicings": [{"frets": [-1,3,2,0,3,0],  "fingers": [0,3,2,0,4,0],   "barre": null}] }
+  ],
+  "bass": [
+    { "name": "E", "symbol": "E", "notes": ["E","B"],  "difficulty": "beginner", "voicings": [{"frets": [0,2,-1,-1],  "fingers": [0,2,0,0], "barre": null}] },
+    { "name": "A", "symbol": "A", "notes": ["A","E"],  "difficulty": "beginner", "voicings": [{"frets": [-1,0,2,-1],  "fingers": [0,0,2,0], "barre": null}] },
+    { "name": "D", "symbol": "D", "notes": ["D","A"],  "difficulty": "beginner", "voicings": [{"frets": [-1,-1,0,2],  "fingers": [0,0,0,2], "barre": null}] },
+    { "name": "G", "symbol": "G", "notes": ["G","D"],  "difficulty": "beginner", "voicings": [{"frets": [3,5,-1,-1],  "fingers": [1,4,0,0], "barre": null}] },
+    { "name": "C", "symbol": "C", "notes": ["C","G"],  "difficulty": "beginner", "voicings": [{"frets": [-1,3,5,-1],  "fingers": [0,1,4,0], "barre": null}] },
+    { "name": "B", "symbol": "B", "notes": ["B","F#"], "difficulty": "beginner", "voicings": [{"frets": [-1,2,4,-1],  "fingers": [0,1,3,0], "barre": null}] },
+    { "name": "F", "symbol": "F", "notes": ["F","C"],  "difficulty": "beginner", "voicings": [{"frets": [1,3,-1,-1],  "fingers": [1,3,0,0], "barre": null}] }
+  ],
+  "ukulele": [
+    { "name": "C major", "symbol": "C",  "notes": ["C","E","G"],     "difficulty": "beginner",     "voicings": [{"frets": [0,0,0,3], "fingers": [0,0,0,3], "barre": null}] },
+    { "name": "G major", "symbol": "G",  "notes": ["G","B","D"],     "difficulty": "beginner",     "voicings": [{"frets": [0,2,3,2], "fingers": [0,1,3,2], "barre": null}] },
+    { "name": "A minor", "symbol": "Am", "notes": ["A","C","E"],     "difficulty": "beginner",     "voicings": [{"frets": [2,0,0,0], "fingers": [2,0,0,0], "barre": null}] },
+    { "name": "F major", "symbol": "F",  "notes": ["F","A","C"],     "difficulty": "beginner",     "voicings": [{"frets": [2,0,1,0], "fingers": [2,0,1,0], "barre": null}] },
+    { "name": "D major", "symbol": "D",  "notes": ["D","F#","A"],    "difficulty": "beginner",     "voicings": [{"frets": [2,2,2,0], "fingers": [2,3,4,0], "barre": null}] },
+    { "name": "E minor", "symbol": "Em", "notes": ["E","G","B"],     "difficulty": "intermediate", "voicings": [{"frets": [0,4,3,2], "fingers": [0,4,3,2], "barre": null}] },
+    { "name": "A major", "symbol": "A",  "notes": ["A","C#","E"],    "difficulty": "beginner",     "voicings": [{"frets": [2,1,0,0], "fingers": [2,1,0,0], "barre": null}] },
+    { "name": "D minor", "symbol": "Dm", "notes": ["D","F","A"],     "difficulty": "beginner",     "voicings": [{"frets": [2,2,1,0], "fingers": [3,4,1,0], "barre": null}] },
+    { "name": "E major", "symbol": "E",  "notes": ["E","G#","B"],    "difficulty": "intermediate", "voicings": [{"frets": [1,4,0,2], "fingers": [1,4,0,2], "barre": null}] },
+    { "name": "G7",      "symbol": "G7", "notes": ["G","B","D","F"], "difficulty": "beginner",     "voicings": [{"frets": [0,2,1,2], "fingers": [0,2,1,3], "barre": null}] }
+  ]
+}
